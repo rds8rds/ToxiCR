@@ -1,0 +1,22 @@
+# this is the latest version of the requirements.txt file
+
+tensorflow[and-cuda]==2.15.1
+tensorflow-text==2.15.0
+tf-models-official==2.15.0
+tensorflow-hub>=0.16.1
+
+# Scientific Python
+numpy>=1.24
+pandas>=1.5
+scikit-learn==1.2.2
+sklearn-pandas>=2.2.0
+
+# NLP / text utilities
+nltk>=3.5
+spacy==3.5.2
+
+# Excel + graph utilities
+openpyxl>=3.0.9
+pydot
+graphviz
+
